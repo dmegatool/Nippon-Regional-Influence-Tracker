@@ -11,6 +11,10 @@ An unofficial, fan-made Android companion app built to track regional influence 
   - Automatic descending sort after **3 seconds** of inactivity in each region.
 - **Persistent Game State**: Automatically saves selected colors, regional scores, and column order so nothing is lost if the app is closed or restarted.
 
+<img width="864" height="385" alt="image" src="https://github.com/user-attachments/assets/9ec4fdae-c4be-4d6a-906a-602d760b56f5" />
+<img width="864" height="385" alt="image" src="https://github.com/user-attachments/assets/8b2b1e40-6cc1-42a2-9373-71bf903b2286" />
+<img width="861" height="387" alt="image" src="https://github.com/user-attachments/assets/2f85d86f-b717-4268-adaf-b9df0602e910" />
+
 ## Building from Source
 1. Open the project folder in **Android Studio** (Ladybug or newer recommended).
 2. Let Gradle sync (JDK 17, Android SDK 35).
